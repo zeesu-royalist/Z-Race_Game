@@ -74,12 +74,12 @@ export function ControlsOverlay() {
         {/* Center Quick Action Buttons */}
         <div className="header-actions">
 
-          /* <a
-            href="https://z-race-2.vercel.app"
+           <a
+            href="https://z-race.vercel.app"
             className="action-pill race-idle-pill"
           >
             V2
-          </a> */
+          </a> 
 
           {/* Race Mode Toggle */}
           <button
